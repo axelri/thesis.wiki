@@ -9,3 +9,5 @@
 [2048 is (pspace) hard, but sometimes easy](http://eccc.hpi-web.de/report/2014/116/download/)
 
 [Computational Complexity of Games and Puzzles](http://www.ics.uci.edu/~eppstein/cgt/hard.html)
+
+[Some minesweeper configurations](http://web.mat.bham.ac.uk/R.W.Kaye/minesw/minesw.pdf)
