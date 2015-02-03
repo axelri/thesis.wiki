@@ -4,6 +4,6 @@
 
 [Hardness of lemmings](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.92.8338&rep=rep1&type=pdf)
 
-[Bejeweled, Candy Crush and other Match-Three Games are (NP-)Hard](Bejeweled, Candy Crush and other Match-Three Games are (NP-)Hard)
+[Bejeweled, Candy Crush and other Match-Three Games are (NP-)Hard](http://arxiv.org/abs/1403.5830)
 
 [2048 is (pspace) hard, but sometimes easy](http://eccc.hpi-web.de/report/2014/116/download/)
