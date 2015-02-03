@@ -7,3 +7,5 @@
 [Bejeweled, Candy Crush and other Match-Three Games are (NP-)Hard](http://arxiv.org/abs/1403.5830)
 
 [2048 is (pspace) hard, but sometimes easy](http://eccc.hpi-web.de/report/2014/116/download/)
+
+[Computational Complexity of Games and Puzzles](http://www.ics.uci.edu/~eppstein/cgt/hard.html)
