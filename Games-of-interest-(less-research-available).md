@@ -3,6 +3,8 @@
 
 [Bomberman](http://en.wikipedia.org/wiki/Bomberman)
 
+[Lumines](http://en.wikipedia.org/wiki/Lumines)
+
 ## Platform
 [Fez](http://en.wikipedia.org/wiki/Fez)
 
