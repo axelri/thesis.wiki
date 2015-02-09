@@ -11,3 +11,5 @@
 [Computational Complexity of Games and Puzzles](http://www.ics.uci.edu/~eppstein/cgt/hard.html)
 
 [Some minesweeper configurations](http://web.mat.bham.ac.uk/R.W.Kaye/minesw/minesw.pdf)
+
+[Lumines strategies](http://www.ulb.ac.be/di/algo/secollet/papers/accl06.pdf)
