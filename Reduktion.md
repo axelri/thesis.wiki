@@ -1,0 +1,1 @@
+Idé: Kolla i Lumines-avhandlingen och försök maximera antalet block för en given terräng. Slå ihop flera små terränger i en trajectory för att få minst k block. Försök hitta en reduktion till detta.
